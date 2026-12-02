@@ -1,0 +1,10 @@
+node_modules
+auth_*
+auth*
+*.log
+BACKUP*
+*.bak
+*.BACKUP*
+backups
+media
+videos
